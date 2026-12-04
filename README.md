@@ -38,19 +38,7 @@ i say yes before i know how, then figure it out on the way down. that's produced
 - anime, manga, and an unreasonable amount of webnovels. **orv** forever.
 - one dog. more dogs pending.
 
-```yaml
-[ Character Information ]
-Name:            Arpit Walia
-Class:           Ronin (CSE '27, Thapar)
-Sponsor:         "Shiba of the Burning House"
-Attributes:      Jack of All Trades · Head-First Diver · Main Character (unverified)
-Exclusive Skills:
-  - I Can Make It Happen       Lv. ∞
-  - Jump Before Looking        Lv. MAX
-  - Webnovel Speedreading      Lv. 10   # 551 chapters is a warm-up
-  - Dog Petting                Lv. EX
-Stigma:          This Is Fine Lv. 5
-```
+<img src="./assets/orv/character.svg" width="100%" alt="[Character Information] Arpit Walia. Exclusive skills: Omniscient Reader's Viewpoint (LLMs and agents), Fourth Wall (TypeScript), Bookmark (Python), Character List (React, Next.js), Ways of Survival (FastAPI, WebSockets), Sage's Eye (PyTorch, RL), Breaking the Sky Swordsmanship (Rust), Electrification (ESP32, C)."/>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
@@ -96,6 +84,8 @@ Stigma:          This Is Fine Lv. 5
 
 ## 巻ノ三 · The Book of Fire <sub><sup>*things i made*</sup></sub>
 
+<img src="./assets/orv/scenario-log.svg" width="100%" alt="[Scenario Log] latest public repositories pushed, with their last commit"/>
+
 | | |
 |---|---|
 | **[bell-deskpet](https://github.com/Arpit-oo/bell-deskpet)** | a desktop pet, and also a small robot on my desk that blinks and sings along to spotify |
@@ -105,7 +95,7 @@ Stigma:          This Is Fine Lv. 5
 | **[lloyd](https://github.com/Arpit-oo/lloyd)** | hand it a messy, self-contradicting brand folder, get a campaign back |
 | **[lil-agents-windows](https://github.com/Arpit-oo/lil-agents-windows)** | tiny companions that walk along your taskbar |
 
-<sub>the rest are in the repos tab, in various states of done.</sub>
+<sub>52 worldlines in total. the rest are in the repos tab, in various states of done.</sub>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
@@ -138,7 +128,11 @@ Stigma:          This Is Fine Lv. 5
 
 - in this town everyone is building an ai startup and nobody has a job. the dog is the only one with steady income (paid in treats).
 - reading something with 1,500 chapters. will finish it before you finish this page.
-- musashi had 61 duels. i have 39 repos. we are not the same.
+- musashi had 61 duels. i have 52 repos. we are not the same.
+
+<img src="./assets/orv/constellations.svg" width="100%" alt="[Indirect messages from the constellations]"/>
+
+<img src="./assets/orv/channel.svg" width="100%" alt="[Star Stream channel] live stats: commits, contributions, repositories, streak, followers, last 30 days, languages"/>
 
 <div align="center">
 
@@ -167,6 +161,14 @@ Stigma:          This Is Fine Lv. 5
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
+
+<img src="./assets/orv/sponsors.svg" width="100%" alt="[Several constellations wish to contact you]"/>
+
+<a href="https://arpitwalia.me"><img src="https://img.shields.io/badge/option_1-arpitwalia.me-f2c46d?style=for-the-badge&labelColor=0f1626" alt="arpitwalia.me"/></a>
+<a href="https://x.com/arpot_00"><img src="https://img.shields.io/badge/option_2-@arpot__00-8fb3ff?style=for-the-badge&labelColor=0f1626" alt="x"/></a>
+<a href="mailto:arpit13walia@gmail.com"><img src="https://img.shields.io/badge/option_3-arpit13walia@gmail.com-e9eef7?style=for-the-badge&labelColor=0f1626" alt="mail"/></a>
+
+<br/><br/>
 
 <sub><i>我事において後悔をせず</i> · do not regret what you have done · musashi</sub>
 

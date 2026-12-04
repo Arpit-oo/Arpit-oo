@@ -1,0 +1,31 @@
+name: star stream broadcast
+
+on:
+  schedule:
+    - cron: "0 18 * * *" # 23:30 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  broadcast:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install fonttools
+      - name: redraw the system windows
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/orv_cards.py
+      - name: commit
+        run: |
+          git config user.name "Arpit-oo"
+          git config user.email "148451436+Arpit-oo@users.noreply.github.com"
+          git add assets/orv scripts/data
+          git diff --cached --quiet || git commit -m "[The Star Stream has updated the channel ratings.]"
+          git pull --rebase -q
+          git push
