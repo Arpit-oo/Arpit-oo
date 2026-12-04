@@ -149,8 +149,8 @@ Overall Stats:   Stamina ?? | Strength ?? | Agility HIGH | Magic Power: TypeScri
 ### 📜 Scroll of the Day
 
 <!--SCROLL:START-->
-> *“Today is victory over yourself of yesterday.”*  
-> — Miyamoto Musashi  
+> *“A sword unused rusts. A side project unstarted is merely Tuesday.”*  
+> — Arpit  
 > <sub>scroll unrolled on 2026-12-04 · a new one falls every dawn ❄</sub>
 <!--SCROLL:END-->
 
