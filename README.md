@@ -10,6 +10,8 @@
 
 <img src="./assets/hero.svg" alt="Arpit Walia. A shiba ronin in a straw hat sits in the snow below a vermilion pagoda and Mount Fuji." width="100%"/>
 
+<br/>
+
 <a href="https://arpitwalia.me"><img src="https://img.shields.io/badge/arpitwalia.me-c8381f?style=flat-square" alt="site"/></a>
 <a href="https://x.com/arpot_00"><img src="https://img.shields.io/badge/x-@arpot__00-1e1a17?style=flat-square" alt="x"/></a>
 <a href="mailto:arpit13walia@gmail.com"><img src="https://img.shields.io/badge/mail-arpit13walia@gmail.com-1e1a17?style=flat-square" alt="mail"/></a>
@@ -84,8 +86,6 @@ outside of that: anime, manga, and an unreasonable amount of webnovels (orv, for
   <img alt="a red line cutting through a snowy contribution graph" src="https://raw.githubusercontent.com/Arpit-oo/Arpit-oo/output/snow-snake-dark.svg"/>
 </picture>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Arpit-oo&show_icons=true&count_private=true&include_all_commits=true&hide_title=true&hide_rank=false&bg_color=f4efe6&text_color=1e1a17&icon_color=c8381f&ring_color=c8381f&border_color=1e1a17&border_radius=10" alt="stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arpit-oo&layout=compact&langs_count=6&hide_title=true&bg_color=f4efe6&text_color=1e1a17&border_color=1e1a17&border_radius=10" alt="languages"/>
 
 </div>
 
