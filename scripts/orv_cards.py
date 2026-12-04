@@ -148,7 +148,7 @@ def character():
         s.append(F.text(val, 456, y, 14, TXT))
         y += 30
     s.append(F.text("Stigma", 80, y + 10, 16, ICE))
-    s.append(F.text("[Jump First Lv. MAX]  [This Is Fine Lv. 5]", 210, y + 10, 15, RED))
+    s.append(F.text("[Fearless LARP Lv. MAX]  [Lore Keeper Lv. 9]", 210, y + 10, 15, RED))
 
     # right column: tech stack as exclusive skills
     x0 = 640

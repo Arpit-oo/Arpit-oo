@@ -12,7 +12,7 @@
 
 <img src="./assets/banner.svg" alt="Arpit Walia. A lone ronin and his shiba stand on a snowy ridge against a blood moon." width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Shippori+Mincho&weight=700&size=22&duration=2800&pause=900&color=E8483A&center=true&vCenter=true&width=760&lines=i+jump+in+head+first.+every+time.;jack+of+all+trades.+confident+in+all+of+em.;give+me+the+problem.+i+can+make+it+happen.;huss+huss" alt="i jump in head first. every time."/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Shippori+Mincho&weight=700&size=22&duration=2800&pause=900&color=E8483A&center=true&vCenter=true&width=760&lines=lore+maxing%2C+daily.;give+me+the+problem.+i+can+make+it+happen.;currently+reading+chapter+1%2C204+of+something.;huss+huss" alt="lore maxing, daily."/></a>
 
 <br/>
 
@@ -32,9 +32,9 @@
 
 hi, i'm **arpit**. cse at **thapar**, out in 2027.
 
-i say yes before i know how, then figure it out on the way down. that's produced a robot on my desk with eyes, an alphazero that plays connect four, and a way to teleport out of zoom calls. it has also produced a graveyard of half-finished things. that's the deal.
+i say yes first and work out the how later. so far that's given me a robot on my desk with eyes, an alphazero that plays connect four, and a way to teleport out of zoom calls. also a graveyard of half-finished things. no notes.
 
-- jack of all trades, and weirdly confident in all of them
+- jack of all trades, weirdly confident in all of them
 - anime, manga, and an unreasonable amount of webnovels. **orv** forever.
 - one dog. more dogs pending.
 
@@ -42,7 +42,9 @@ i say yes before i know how, then figure it out on the way down. that's produced
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 巻ノ二 · The Book of Water <sub><sup>*words worth carrying*</sup></sub>
+## 巻ノ二 · The Book of Water <sub><sup>*words i live by*</sup></sub>
+
+<img src="./assets/creed.svg" width="100%" alt="Words I live by: lore maxing. If you're afraid, don't LARP it. If you LARP it, don't be afraid."/>
 
 <img src="./assets/quote.svg" width="100%" alt="All strong people are truly kind. (Vagabond)"/>
 
@@ -127,7 +129,7 @@ i say yes before i know how, then figure it out on the way down. that's produced
 </div>
 
 - in this town everyone is building an ai startup and nobody has a job. the dog is the only one with steady income (paid in treats).
-- reading something with 1,500 chapters. will finish it before you finish this page.
+- lore maxing is a lifestyle. if a thing doesn't have lore yet, i will give it some.
 - musashi had 61 duels. i have 52 repos. we are not the same.
 
 <img src="./assets/orv/constellations.svg" width="100%" alt="[Indirect messages from the constellations]"/>
@@ -154,7 +156,7 @@ i say yes before i know how, then figure it out on the way down. that's produced
 > *However, one thing is certain.*<br/>
 > ***You who are reading this now will survive."***
 
-**[ scenario cleared ]** · **[the constellation 'Shiba of the Burning House' nods.]**
+**[ scenario cleared ]** · **[you have obtained the title: The Reader.]**
 
 </details>
 

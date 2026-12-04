@@ -470,7 +470,7 @@ def scenario():
     rows = [
         ("Category", "Main"),
         ("Difficulty", "F. he will make it happen."),
-        ("Clear", "hand Arpit a problem. any problem. watch him jump."),
+        ("Clear", "hand Arpit a problem. he will build a whole lore around it."),
         ("Time limit", "before he finishes another 2,000-chapter webnovel"),
         ("Reward", "one finished thing, 300 coins, one extra dog"),
         ("Failure", "???"),
