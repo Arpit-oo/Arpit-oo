@@ -156,7 +156,7 @@ def character():
     s.append(F.text("Exclusive Skills", x0, 132, 16, ICE))
     y = 172
     for i, (skill, real, lv, mx) in enumerate(SKILLS):
-        s.append(f'<g class="sk" style="animation-delay:{i * .18:.2f}s">')
+        s.append("<g>")
         s.append(F.text(f"[{skill}]", x0, y, 15, TXT))
         s.append(F.text(f"Lv. {lv}", W - 80, y, 15, GOLD if lv >= 9 else ICE_L, anchor="end"))
         s.append(F.text(real, x0 + 14, y + 22, 13, DIM))
@@ -333,7 +333,7 @@ def channel(d):
     for i, x in enumerate(last):
         h = max(2, bh * x["contributionCount"] / mx)
         col = RED if i == len(last) - 1 else ICE
-        s.append(f'<rect class="gr" style="transform-origin:{bx + i * gap:.0f}px {by}px;animation-delay:{i * .03:.2f}s" '
+        s.append(f'<rect '
                  f'x="{bx + i * gap:.1f}" y="{by - h:.1f}" width="{gap * .7:.1f}" height="{h:.1f}" rx="2" fill="{col}"/>')
     s.append(f'<line x1="{bx}" y1="{by + 2}" x2="{bx + bw}" y2="{by + 2}" stroke="{ICE}" stroke-opacity=".3"/>')
 
@@ -366,15 +366,15 @@ def scenario_log(u):
         if len(items) == 5:
             break
     W, H = 1280, 140 + 62 * len(items) + 50
-    css = ".r{animation:r .5s ease-out both}@keyframes r{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}"
+    css = ".c{animation:c 2.4s ease-in-out infinite}@keyframes c{0%,100%{opacity:.55}50%{opacity:1}}"
     s = [frame(W, H, "Scenario Log · recently cleared", css)]
     y = 130
     for i, (name, msg, when, lang) in enumerate(items):
         msg = msg if len(msg) <= 64 else msg[:61] + "..."
-        s.append(f'<g class="r" style="animation-delay:{i * .15:.2f}s">')
+        s.append(f'<g>')
         s.append(F.text(f"#{i + 1:02d}", 80, y + 6, 15, DIM))
         s.append(F.text(f"<{name}>", 140, y + 6, 17, GOLD))
-        s.append(F.text("CLEARED", W - 80, y + 6, 14, "#7fd48b", anchor="end"))
+        s.append(f'<g class="c" style="animation-delay:-{i * .4:.1f}s">' + F.text("CLEARED", W - 80, y + 6, 14, "#7fd48b", anchor="end") + "</g>")
         s.append(F.text(f"\"{msg}\"", 140, y + 32, 14, TXT))
         tag = f"{ago(when)}" + (f" · {lang['name']}" if lang else "")
         s.append(F.text(tag, W - 80, y + 32, 13, DIM, anchor="end"))
