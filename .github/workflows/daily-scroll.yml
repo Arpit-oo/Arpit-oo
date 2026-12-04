@@ -1,0 +1,27 @@
+name: daily scroll
+
+on:
+  schedule:
+    - cron: "30 0 * * *" # 06:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unroll:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: unroll today's scroll
+        run: python scripts/quote.py
+      - name: commit
+        run: |
+          git config user.name "Arpit-oo"
+          git config user.email "148451436+Arpit-oo@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "❄ unroll the scroll of $(date -u +%F)"
+          git push
