@@ -1,30 +1,60 @@
 <!--
+  [ Hidden Scenario discovered! ]
   "There are three ways to survive in a ruined world.
    I have forgotten some of them now. However, one thing is certain.
    You who are reading this now will survive."
+     — Three Ways to Survive in a Ruined World
 
   you opened the source. that makes you the reader. hi, dokja.
 -->
 
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Arpit Walia. A shiba ronin in a straw hat sits in the snow below a vermilion pagoda and Mount Fuji." width="100%"/>
+<img src="./assets/banner.svg" alt="Arpit Walia. A lone ronin and his shiba stand on a snowy ridge against a blood moon." width="100%"/>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Shippori+Mincho&weight=700&size=22&duration=2800&pause=900&color=E8483A&center=true&vCenter=true&width=760&lines=i+jump+in+head+first.+every+time.;jack+of+all+trades.+confident+in+all+of+em.;give+me+the+problem.+i+can+make+it+happen.;huss+huss" alt="i jump in head first. every time."/></a>
 
 <br/>
 
-<a href="https://arpitwalia.me"><img src="https://img.shields.io/badge/arpitwalia.me-c8381f?style=flat-square" alt="site"/></a>
-<a href="https://x.com/arpot_00"><img src="https://img.shields.io/badge/x-@arpot__00-1e1a17?style=flat-square" alt="x"/></a>
-<a href="mailto:arpit13walia@gmail.com"><img src="https://img.shields.io/badge/mail-arpit13walia@gmail.com-1e1a17?style=flat-square" alt="mail"/></a>
+<a href="https://arpitwalia.me"><img src="https://img.shields.io/badge/arpitwalia.me-e8483a?style=for-the-badge&labelColor=0b1020" alt="website"/></a>
+<a href="https://x.com/arpot_00"><img src="https://img.shields.io/badge/@arpot__00-0b1020?style=for-the-badge&logo=x&logoColor=e9eef7" alt="X"/></a>
+<a href="mailto:arpit13walia@gmail.com"><img src="https://img.shields.io/badge/arpit13walia@gmail.com-1a2440?style=for-the-badge&logo=gmail&logoColor=e9eef7" alt="email"/></a>
 
 </div>
 
-hi, i'm arpit. cse at thapar, out in 2027.
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-i say yes before i know how, then figure it out on the way. so far that has produced a robot on my desk with eyes, an alphazero that plays connect four, and a way to teleport out of zoom calls. it has also produced a graveyard of half-finished things. that's the deal.
+## 巻ノ一 · The Book of Earth <sub><sup>*who is this*</sup></sub>
 
-outside of that: anime, manga, and an unreasonable amount of webnovels (orv, forever). one dog. more dogs pending.
+> *snow on the katana.*
+> *he never read the manual.*
+> *it worked anyway.*
+
+hi, i'm **arpit**. cse at **thapar**, out in 2027.
+
+i say yes before i know how, then figure it out on the way down. that's produced a robot on my desk with eyes, an alphazero that plays connect four, and a way to teleport out of zoom calls. it has also produced a graveyard of half-finished things. that's the deal.
+
+- jack of all trades, and weirdly confident in all of them
+- anime, manga, and an unreasonable amount of webnovels. **orv** forever.
+- one dog. more dogs pending.
+
+```yaml
+[ Character Information ]
+Name:            Arpit Walia
+Class:           Ronin (CSE '27, Thapar)
+Sponsor:         "Shiba of the Burning House"
+Attributes:      Jack of All Trades · Head-First Diver · Main Character (unverified)
+Exclusive Skills:
+  - I Can Make It Happen       Lv. ∞
+  - Jump Before Looking        Lv. MAX
+  - Webnovel Speedreading      Lv. 10   # 551 chapters is a warm-up
+  - Dog Petting                Lv. EX
+Stigma:          This Is Fine Lv. 5
+```
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 巻ノ二 · The Book of Water <sub><sup>*words worth carrying*</sup></sub>
 
 <img src="./assets/quote.svg" width="100%" alt="All strong people are truly kind. (Vagabond)"/>
 
@@ -54,21 +84,7 @@ outside of that: anime, manga, and an unreasonable amount of webnovels (orv, for
 </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-### things i made
-
-- **[bell-deskpet](https://github.com/Arpit-oo/bell-deskpet)**: a desktop pet, and also a small robot on my desk that blinks and sings along to spotify
-- **[instant-transmission](https://github.com/Arpit-oo/instant-transmission)**: two fingers to your forehead and you vanish from your webcam. works on zoom, meet, teams
-- **[alphazero-connect4](https://github.com/Arpit-oo/alphazero-connect4)**: let a laptop gpu play connect four against itself until it got good
-- **[bountiful-lyrics](https://github.com/Arpit-oo/bountiful-lyrics)**: word-by-word lyrics that glow with the beat
-- **[lloyd](https://github.com/Arpit-oo/lloyd)**: hand it a messy, self-contradicting brand folder, get a campaign back
-
-<sub>the rest are in the repos tab, in various states of done.</sub>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-### scroll of the day
+**scroll of the day**
 
 <!--SCROLL:START-->
 > *"Accept everything just the way it is."*  
@@ -78,6 +94,52 @@ outside of that: anime, manga, and an unreasonable amount of webnovels (orv, for
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
+## 巻ノ三 · The Book of Fire <sub><sup>*things i made*</sup></sub>
+
+| | |
+|---|---|
+| **[bell-deskpet](https://github.com/Arpit-oo/bell-deskpet)** | a desktop pet, and also a small robot on my desk that blinks and sings along to spotify |
+| **[instant-transmission](https://github.com/Arpit-oo/instant-transmission)** | two fingers to your forehead and you vanish from your webcam. zoom, meet, teams |
+| **[alphazero-connect4](https://github.com/Arpit-oo/alphazero-connect4)** | let a laptop gpu play connect four against itself until it got good |
+| **[bountiful-lyrics](https://github.com/Arpit-oo/bountiful-lyrics)** | word-by-word lyrics that glow with the beat |
+| **[lloyd](https://github.com/Arpit-oo/lloyd)** | hand it a messy, self-contradicting brand folder, get a campaign back |
+| **[lil-agents-windows](https://github.com/Arpit-oo/lil-agents-windows)** | tiny companions that walk along your taskbar |
+
+<sub>the rest are in the repos tab, in various states of done.</sub>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 巻ノ四 · The Book of Wind <sub><sup>*the original*</sup></sub>
+
+<div align="center">
+
+<img src="./assets/musashi/whale-kuniyoshi.jpg" width="100%" alt="Miyamoto Musashi attacking a giant whale, woodblock triptych by Utagawa Kuniyoshi"/>
+
+<sub>musashi stabbing a whale the size of an island. utagawa kuniyoshi, c. 1847. the energy i bring to every new project.</sub>
+
+<br/><br/>
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="./assets/musashi/self-portrait.jpg" height="420" alt="Self-portrait of Miyamoto Musashi"/><br/><sub>musashi, by musashi. two swords, zero shoes.</sub></td>
+<td align="center" width="50%"><img src="./assets/musashi/hotei-cockfight.jpg" height="420" alt="Hotei Watching a Cockfight, ink painting by Miyamoto Musashi"/><br/><sub><i>hotei watching a cockfight</i>, ink, also by musashi. undefeated in 61 duels <b>and</b> could paint.</sub></td>
+</tr>
+</table>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 巻ノ五 · The Book of the Void <sub><sup>*everything else*</sup></sub>
+
+<div align="center">
+<img src="./assets/this-is-fine.svg" width="100%" alt="A shiba in a straw hat sips tea in a burning room and says: i am fine."/>
+</div>
+
+- in this town everyone is building an ai startup and nobody has a job. the dog is the only one with steady income (paid in treats).
+- reading something with 1,500 chapters. will finish it before you finish this page.
+- musashi had 61 duels. i have 39 repos. we are not the same.
+
 <div align="center">
 
 <picture>
@@ -86,20 +148,10 @@ outside of that: anime, manga, and an unreasonable amount of webnovels (orv, for
   <img alt="a red line cutting through a snowy contribution graph" src="https://raw.githubusercontent.com/Arpit-oo/Arpit-oo/output/snow-snake-dark.svg"/>
 </picture>
 
-
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-### misc
-
-- in this town everyone is building an ai startup and nobody has a job. the dog is the only one with steady income (paid in treats).
-- current status: house on fire. i am fine.
-- reading something with 1,500 chapters. i will finish it before you finish this page.
-- huss huss.
-
 <details>
-<summary><sub>[ a hidden scenario has appeared ]</sub></summary>
+<summary>🔒 <b>[ a hidden scenario has appeared ]</b></summary>
 <br/>
 
 <img src="./assets/scenario.svg" width="100%" alt="Main scenario #27: hire the ronin"/>
@@ -108,9 +160,18 @@ outside of that: anime, manga, and an unreasonable amount of webnovels (orv, for
 > *However, one thing is certain.*
 > ***You who are reading this now will survive."***
 
+**[ scenario cleared ]** · **[the constellation 'Shiba of the Burning House' nods.]**
+
 </details>
 
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
 <div align="center">
-<br/>
-<sub><i>我事において後悔をせず</i> · do not regret what you have done</sub>
+
+<sub><i>我事において後悔をせず</i> · do not regret what you have done · musashi</sub>
+
+<sub>❄ huss huss ❄</sub>
+
+<sub><sub>musashi artwork: public domain, via wikimedia commons</sub></sub>
+
 </div>
