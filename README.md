@@ -26,8 +26,8 @@
 
 ## 巻ノ一 · The Book of Earth <sub><sup>*who is this*</sup></sub>
 
-> *snow on the katana.*
-> *he never read the manual.*
+> *snow on the katana.*<br/>
+> *he never read the manual.*<br/>
 > *it worked anyway.*
 
 hi, i'm **arpit**. cse at **thapar**, out in 2027.
@@ -156,8 +156,8 @@ Stigma:          This Is Fine Lv. 5
 
 <img src="./assets/scenario.svg" width="100%" alt="Main scenario #27: hire the ronin"/>
 
-> *"There are three ways to survive in a ruined world. I have forgotten some of them now.*
-> *However, one thing is certain.*
+> *"There are three ways to survive in a ruined world. I have forgotten some of them now.*<br/>
+> *However, one thing is certain.*<br/>
 > ***You who are reading this now will survive."***
 
 **[ scenario cleared ]** · **[the constellation 'Shiba of the Burning House' nods.]**
