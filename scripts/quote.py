@@ -17,9 +17,9 @@ text, who = QUOTES[today.toordinal() % len(QUOTES)]
 
 block = (
     "<!--SCROLL:START-->\n"
-    f"> *“{text}”*  \n"
+    f"> *\"{text}\"*  \n"
     f"> — {who}  \n"
-    f"> <sub>scroll unrolled on {today.isoformat()} · a new one falls every dawn ❄</sub>\n"
+    "> <sub>a new one falls every morning</sub>\n"
     "<!--SCROLL:END-->"
 )
 
