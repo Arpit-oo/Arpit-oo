@@ -134,9 +134,9 @@ def banner():
         + (f' class="tw" style="animation-delay:-{rnd.uniform(0, 3):.1f}s"' if rnd.random() < .35 else "") + "/>"
         for _ in range(90))
 
-    quotes = ["all strong people are truly kind", "think only about your art", "invincible is just a word",
-              "respect the gods, but do not count on them", "today is victory over yourself of yesterday",
-              "do not regret what you have done"]
+    quotes = ["lore maxing", "today is victory over yourself of yesterday",
+              "think lightly of yourself and deeply of the world", "perceive that which cannot be seen",
+              "the way is in training", "do nothing which is of no use"]
     marquee = "     ·     ".join(quotes) + "     ·     "
     mq_size = 17
     mq_w = ser_b.width(marquee, mq_size, 0.6)
@@ -377,6 +377,33 @@ def quote_card():
     (OUT / "quote.svg").write_text(svg, encoding="utf-8")
 
 
+def creed():
+    W, H = 1280, 400
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img">
+<title>Words I live by: lore maxing. If you're afraid, don't LARP it. If you LARP it, don't be afraid.</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070a14"/><stop offset="1" stop-color="{NIGHT_M}"/></linearGradient>
+  <radialGradient id="g" cx=".85" cy=".5" r=".45"><stop offset="0" stop-color="{VERM}" stop-opacity=".22"/><stop offset="1" stop-color="{VERM}" stop-opacity="0"/></radialGradient>
+  <style>.pulse{{animation:p 3.2s ease-in-out infinite}}@keyframes p{{0%,100%{{opacity:.7}}50%{{opacity:1}}}}</style>
+</defs>
+<rect width="{W}" height="{H}" rx="14" fill="url(#bg)"/>
+<rect width="{W}" height="{H}" rx="14" fill="url(#g)" class="pulse"/>
+{mono.text("WORDS I LIVE BY", 92, 76, 15, VERM, tracking=4)}
+{ser_xb.text("Lore maxing.", 86, 172, 84, TEXT, tracking=-1)}
+<rect x="92" y="204" width="56" height="3" fill="{VERM}"/>
+{ser_b.text("If you’re afraid, don’t LARP it.", 92, 262, 34, SUB)}
+{ser_b.text("If you LARP it, don’t be afraid.", 92, 314, 34, TEXT)}
+<g transform="translate(1010 70)">
+  <rect width="150" height="260" rx="10" fill="none" stroke="{VERM}" stroke-width="3"/>
+  {brush.text("覚", 75, 112, 92, VERM, anchor="middle")}
+  {brush.text("悟", 75, 222, 92, VERM, anchor="middle")}
+</g>
+{mono.text("kakugo · resolve", 1085, 360, 12, SUB, anchor="middle", tracking=2)}
+<rect x="1.5" y="1.5" width="{W - 3}" height="{H - 3}" rx="13" fill="none" stroke="#3a4a6b" stroke-width="3"/>
+</svg>'''
+    (OUT / "creed.svg").write_text(svg, encoding="utf-8")
+
+
 def divider():
     W, H = 1280, 34
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="">
@@ -396,7 +423,8 @@ if __name__ == "__main__":
     banner()
     burning_house()
     quote_card()
+    creed()
     divider()
     lib.scenario()
-    for f in ("banner.svg", "this-is-fine.svg", "quote.svg", "divider.svg", "scenario.svg"):
+    for f in ("banner.svg", "this-is-fine.svg", "quote.svg", "creed.svg", "divider.svg", "scenario.svg"):
         print(f, (OUT / f).stat().st_size // 1024, "KB")
