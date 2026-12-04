@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="30" viewBox="0 0 820 30" role="img" aria-label="divider">
+  <style>.spin{animation:spin 12s linear infinite;transform-origin:410px 15px}@keyframes spin{to{transform:rotate(360deg)}}</style>
+  <line x1="40" y1="15" x2="370" y2="15" stroke="#8fb3ff" stroke-opacity=".45" stroke-width="1.2"/>
+  <line x1="450" y1="15" x2="780" y2="15" stroke="#8fb3ff" stroke-opacity=".45" stroke-width="1.2"/>
+  <circle cx="370" cy="15" r="2" fill="#e8483a"/><circle cx="450" cy="15" r="2" fill="#e8483a"/>
+  <g class="spin" stroke="#8fb3ff" stroke-width="1.8" stroke-linecap="round">
+    <path d="M410 3 V27 M399.6 9 L420.4 21 M399.6 21 L420.4 9"/>
+    <path d="M406 5 L410 8 L414 5 M406 25 L410 22 L414 25" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330" role="img" aria-label="A new scenario has arrived: Main Scenario — Hire This Ronin">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1422"/>
+      <stop offset="1" stop-color="#16213a"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'DM Mono','JetBrains Mono',Consolas,'Courier New',monospace; }
+      .k { fill: #8fb3ff; }
+      .v { fill: #e9eef7; }
+      .warn { fill: #e8483a; }
+      .glow { animation: glow 2.8s ease-in-out infinite; }
+      @keyframes glow { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+      .type { animation: type 4s steps(40) 1 both; }
+      @keyframes type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="816" height="326" rx="10" fill="url(#bg)" stroke="#8fb3ff" stroke-opacity=".5" stroke-width="1.5"/>
+  <rect x="2" y="2" width="816" height="326" rx="10" fill="none" stroke="#8fb3ff" stroke-width="1.5" class="glow"/>
+  <!-- corner brackets -->
+  <path d="M14 34 V14 H34 M786 14 H806 V34 M806 296 V316 H786 M34 316 H14 V296" stroke="#cfe3ff" stroke-width="2" fill="none"/>
+
+  <text x="410" y="48" text-anchor="middle" class="mono k" font-size="17" letter-spacing="1">[ A new scenario has arrived! ]</text>
+  <line x1="60" y1="64" x2="760" y2="64" stroke="#8fb3ff" stroke-opacity=".35"/>
+
+  <g class="mono" font-size="15">
+    <text x="60" y="98"><tspan class="k">&lt;Main Scenario #27 — Hire The Ronin&gt;</tspan></text>
+    <text x="60" y="130"><tspan class="k">Category  : </tspan><tspan class="v">Main</tspan></text>
+    <text x="60" y="154"><tspan class="k">Difficulty: </tspan><tspan class="v">F (he will make it happen)</tspan></text>
+    <text x="60" y="178"><tspan class="k">Clear     : </tspan><tspan class="v">Give Arpit any problem. Any. Watch him jump in head first.</tspan></text>
+    <text x="60" y="202"><tspan class="k">Time limit: </tspan><tspan class="v">Before he finishes another 2000-chapter webnovel</tspan></text>
+    <text x="60" y="226"><tspan class="k">Reward    : </tspan><tspan class="v">1 shipped product, 300 coins, 1 extra dog (pls)</tspan></text>
+    <text x="60" y="250"><tspan class="k">Failure   : </tspan><tspan class="warn">???</tspan></text>
+  </g>
+
+  <line x1="60" y1="272" x2="760" y2="272" stroke="#8fb3ff" stroke-opacity=".35"/>
+  <text x="410" y="300" text-anchor="middle" class="mono" font-size="13" fill="#b9c6dc" font-style="italic">[The constellation ‘Shiba of the Burning House’ says this is fine.]</text>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="260" viewBox="0 0 820 260" role="img" aria-label="A dog with a tea cup sitting in a burning Japanese house, saying: I am fine">
+  <defs>
+    <style>
+      .mono { font-family: 'DM Mono','JetBrains Mono',Consolas,monospace; }
+      .serif { font-family: 'Shippori Mincho','Noto Serif JP',Georgia,serif; }
+      .fl { animation: flick 0.9s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 50% 100%; }
+      .fl2 { animation: flick 1.3s ease-in-out infinite alternate-reverse; transform-box: fill-box; transform-origin: 50% 100%; }
+      @keyframes flick { from { transform: scaleY(1) skewX(0deg); } to { transform: scaleY(1.18) skewX(-5deg); } }
+      .steam { animation: steam 3s ease-in-out infinite; }
+      @keyframes steam { 0% { opacity: 0; transform: translateY(0); } 40% { opacity: .8; } 100% { opacity: 0; transform: translateY(-16px); } }
+      .smoke { animation: smoke 6s linear infinite; }
+      @keyframes smoke { from { transform: translateY(0); opacity: .5; } to { transform: translateY(-60px); opacity: 0; } }
+    </style>
+    <linearGradient id="room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a1c1a"/>
+      <stop offset="1" stop-color="#6b2a1f"/>
+    </linearGradient>
+  </defs>
+  <rect width="820" height="260" rx="10" fill="url(#room)"/>
+
+  <!-- smoke -->
+  <g fill="#1a0e0e">
+    <circle class="smoke" cx="120" cy="40" r="30"/>
+    <circle class="smoke" cx="400" cy="30" r="40" style="animation-delay:-2s"/>
+    <circle class="smoke" cx="690" cy="45" r="34" style="animation-delay:-4s"/>
+  </g>
+
+  <!-- shoji walls -->
+  <g stroke="#2a1410" stroke-width="3" fill="#e8d9b8" opacity=".9">
+    <rect x="30" y="60" width="150" height="150"/>
+    <rect x="640" y="60" width="150" height="150"/>
+  </g>
+  <g stroke="#2a1410" stroke-width="2">
+    <path d="M80 60 V210 M130 60 V210 M30 110 H180 M30 160 H180"/>
+    <path d="M690 60 V210 M740 60 V210 M640 110 H790 M640 160 H790"/>
+  </g>
+
+  <!-- flames -->
+  <g>
+    <path class="fl" d="M40 215 Q50 150 75 120 Q72 160 95 140 Q100 180 120 150 Q130 190 150 215 Z" fill="#ff7a2f"/>
+    <path class="fl2" d="M60 215 Q68 175 85 160 Q88 185 105 175 Q110 195 125 215 Z" fill="#ffd13b"/>
+    <path class="fl" d="M650 215 Q665 140 700 110 Q695 160 720 135 Q730 175 750 145 Q765 190 785 215 Z" fill="#ff7a2f"/>
+    <path class="fl2" d="M675 215 Q690 170 708 155 Q712 185 730 170 Q740 195 755 215 Z" fill="#ffd13b"/>
+    <path class="fl2" d="M230 70 Q250 40 270 70 Q260 55 250 75 Z" fill="#ff7a2f"/>
+    <path class="fl" d="M540 70 Q560 35 585 70 Q570 52 560 76 Z" fill="#ff7a2f"/>
+  </g>
+
+  <!-- tatami floor -->
+  <rect x="0" y="210" width="820" height="50" fill="#a88c4a"/>
+  <path d="M0 210 H820" stroke="#5a4520" stroke-width="3"/>
+
+  <!-- low table -->
+  <rect x="330" y="186" width="160" height="10" rx="2" fill="#3b2414"/>
+  <rect x="340" y="196" width="8" height="16" fill="#3b2414"/>
+  <rect x="472" y="196" width="8" height="16" fill="#3b2414"/>
+
+  <!-- tea cup + steam -->
+  <path d="M440 170 h22 l-3 16 h-16 z" fill="#e9eef7"/>
+  <path class="steam" d="M447 165 q-4 -8 2 -14 q4 -6 0 -12" stroke="#e9eef7" stroke-width="2" fill="none"/>
+
+  <!-- dog (shiba-ish) sitting -->
+  <g>
+    <ellipse cx="390" cy="176" rx="30" ry="22" fill="#d98b3a"/>
+    <circle cx="392" cy="140" r="22" fill="#d98b3a"/>
+    <path d="M374 126 L378 104 L390 122 Z M394 122 L406 104 L410 126 Z" fill="#d98b3a"/>
+    <ellipse cx="392" cy="150" rx="13" ry="9" fill="#f6e2c4"/>
+    <circle cx="384" cy="138" r="2.4" fill="#1a0e0e"/>
+    <circle cx="400" cy="138" r="2.4" fill="#1a0e0e"/>
+    <ellipse cx="392" cy="147" rx="3" ry="2" fill="#1a0e0e"/>
+    <path d="M386 153 q6 4 12 0" stroke="#1a0e0e" stroke-width="1.6" fill="none"/>
+    <!-- tiny hachimaki headband -->
+    <path d="M371 130 Q392 124 413 130" stroke="#e9eef7" stroke-width="4" fill="none"/>
+    <circle cx="392" cy="127" r="3" fill="#e8483a"/>
+  </g>
+
+  <!-- speech bubble -->
+  <g>
+    <rect x="470" y="88" width="150" height="44" rx="10" fill="#f2f6fb"/>
+    <path d="M482 132 L470 150 L498 132 Z" fill="#f2f6fb"/>
+    <text x="545" y="117" text-anchor="middle" class="serif" font-size="20" font-weight="700" fill="#1a0e0e">i am fine.</text>
+  </g>
+
+  <text x="410" y="246" text-anchor="middle" class="mono" font-size="13" fill="#2a1410">me, 3 days before submission, starting a 4th side project</text>
+</svg>
