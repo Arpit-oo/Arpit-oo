@@ -77,7 +77,7 @@ i say yes first and work out the how later. so far that's given me a robot on my
 **scroll of the day**
 
 <!--SCROLL:START-->
-> *"Perceive that which cannot be seen with the eye."*  
+> *"Do nothing which is of no use."*  
 > — Musashi, The Book of Five Rings  
 > <sub>a new one falls every morning</sub>
 <!--SCROLL:END-->
