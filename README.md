@@ -77,7 +77,7 @@ i say yes first and work out the how later. so far that's given me a robot on my
 **scroll of the day**
 
 <!--SCROLL:START-->
-> *"All strong people are truly kind."*  
+> *"Think only about your art."*  
 > — Vagabond  
 > <sub>a new one falls every morning</sub>
 <!--SCROLL:END-->
