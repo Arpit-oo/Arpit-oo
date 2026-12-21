@@ -77,8 +77,8 @@ i say yes first and work out the how later. so far that's given me a robot on my
 **scroll of the day**
 
 <!--SCROLL:START-->
-> *"The Way is in training."*  
-> — Musashi, The Book of Five Rings  
+> *"Do not be envious of others."*  
+> — Musashi, Dokkōdō  
 > <sub>a new one falls every morning</sub>
 <!--SCROLL:END-->
 
