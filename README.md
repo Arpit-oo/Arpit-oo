@@ -77,8 +77,8 @@ i say yes first and work out the how later. so far that's given me a robot on my
 **scroll of the day**
 
 <!--SCROLL:START-->
-> *"You who are reading this now will survive."*  
-> — Three Ways to Survive in a Ruined World  
+> *"All strong people are truly kind."*  
+> — Vagabond  
 > <sub>a new one falls every morning</sub>
 <!--SCROLL:END-->
 
