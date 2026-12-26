@@ -77,8 +77,8 @@ i say yes first and work out the how later. so far that's given me a robot on my
 **scroll of the day**
 
 <!--SCROLL:START-->
-> *"Invincible is just a word."*  
-> — Vagabond  
+> *"Respect the gods, but do not count on them."*  
+> — Musashi, Dokkōdō  
 > <sub>a new one falls every morning</sub>
 <!--SCROLL:END-->
 
