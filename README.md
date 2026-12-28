@@ -77,8 +77,8 @@ i say yes first and work out the how later. so far that's given me a robot on my
 **scroll of the day**
 
 <!--SCROLL:START-->
-> *"Today is victory over yourself of yesterday."*  
-> — Musashi  
+> *"Do not regret what you have done."*  
+> — Musashi, Dokkōdō  
 > <sub>a new one falls every morning</sub>
 <!--SCROLL:END-->
 
