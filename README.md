@@ -77,8 +77,8 @@ i say yes first and work out the how later. so far that's given me a robot on my
 **scroll of the day**
 
 <!--SCROLL:START-->
-> *"Accept everything just the way it is."*  
-> — Musashi, Dokkōdō  
+> *"Perceive that which cannot be seen with the eye."*  
+> — Musashi, The Book of Five Rings  
 > <sub>a new one falls every morning</sub>
 <!--SCROLL:END-->
 
